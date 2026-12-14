@@ -1,0 +1,38 @@
+mode = "light"
+
+# Blue Hour's sibling, softened: a lighter text, deeper blue-white base, and
+# gentler hues than stock Latte for an overall low-contrast, calm feel.
+# The login/shutdown logo shades from the accent: #bfd1e4 / #89aad1 / #5685bd /
+# #415875 / #293340.
+accent = "#5685bd"
+selection = "#ccd5e6"
+muted = "#8d9ab1"
+
+background = "#e8ecf5"
+dark_background = "#dfe4ef"
+darker_background = "#d5dae8"
+lighter_background = "#f1f4fa"
+
+foreground = "#414e68"
+dark_foreground = "#76859f"
+light_foreground = "#5d6980"
+bright_foreground = "#3c4860"
+
+red = "#c25f76"
+yellow = "#a97d2a"
+orange = "#cc7f62"
+green = "#4a9252"
+cyan = "#579d9f"
+blue = "#5685bd"
+magenta = "#c07ab0"
+brown = "#94786a"
+
+bright_red = "#c9536c"
+bright_yellow = "#b5872c"
+bright_green = "#3f8f45"
+bright_cyan = "#2f9196"
+bright_blue = "#4a7cbb"
+bright_magenta = "#c560b3"
+
+# Catppuccin's mauve, calmed, for the app icons.
+icon_mark = "#9c77d0"
